@@ -55,7 +55,7 @@ export default defineSite({
   plugin: "meetup",
   skill: "meetup",
   repo: "hoaj/meetup-plugin",
-  version: "0.1.0",
+  version: "0.1.1",
   generatedWith: "0.36.0",
   origin: "https://www.meetup.com",
   graphqlPath: "/gql2",

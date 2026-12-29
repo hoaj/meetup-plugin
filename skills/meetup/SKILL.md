@@ -2,7 +2,7 @@
 name: meetup
 description: "Use when the user asks for public events or groups on Meetup (meetup.com): events in a city or near a point, by search words, category (technology, sports, social…), type (in person, online, hybrid), dates, distance or how many are going; one event with its venue, price, hosts, topics and RSVP counts; a group's profile (members, rating, organizer, links) or its upcoming and past events; or groups that match search words. Read only."
 ---
-<!-- version: 0.1.0 -->
+<!-- version: 0.1.1 -->
 
 # meetup
 
