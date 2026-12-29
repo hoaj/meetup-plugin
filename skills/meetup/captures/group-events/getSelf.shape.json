@@ -1,0 +1,40 @@
+{
+  "operation": "getSelf",
+  "kind": "graphql",
+  "effect": "write",
+  "effectUnknown": true,
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "POST",
+  "path": "/gql2",
+  "graphql": {
+    "operationName": "getSelf",
+    "operationType": "query",
+    "query": null,
+    "persisted": true
+  },
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "accept-language": null,
+      "apollographql-client-name": null,
+      "baggage": null,
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "user-agent": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {}
+    }
+  },
+  "responses": [],
+  "seen": 12,
+  "aborted": 12
+}

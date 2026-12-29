@@ -1,0 +1,51 @@
+{
+  "operation": "GET /images/complex-icons/meetup-logo-symbol.svg",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "GET",
+  "path": "/images/complex-icons/meetup-logo-symbol.svg",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "baggage": null,
+      "cookie": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "user-agent": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "image/svg+xml",
+      "headers": {
+        "accept-ranges": null,
+        "age": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-security-policy": null,
+        "content-type": "image/svg+xml",
+        "date": null,
+        "etag": null,
+        "last-modified": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "text"
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

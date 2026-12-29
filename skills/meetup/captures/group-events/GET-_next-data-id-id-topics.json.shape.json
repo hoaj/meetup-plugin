@@ -1,0 +1,114 @@
+{
+  "operation": "GET /_next/data/:id/:id/topics.json",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "GET",
+  "path": "/_next/data/:id/:id/topics.json",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "baggage": null,
+      "cookie": null,
+      "purpose": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "traceparent": null,
+      "user-agent": null,
+      "x-middleware-prefetch": null,
+      "x-nextjs-data": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-nextjs-cache": null,
+        "x-nextjs-matched-path": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "SIFT_SESSION_ID"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "pageProps": {
+              "type": "object",
+              "fields": {
+                "memberLocale": {
+                  "type": "string"
+                },
+                "localeMessages": {
+                  "type": "record",
+                  "values": {
+                    "type": "string"
+                  }
+                },
+                "topicsCategories": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "fields": {
+                      "name": {
+                        "type": "string"
+                      },
+                      "shortname": {
+                        "type": "string"
+                      },
+                      "topics": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "fields": {
+                            "__typename": {
+                              "type": "string"
+                            },
+                            "id": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "urlkey": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "__N_SSG": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

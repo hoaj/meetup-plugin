@@ -1,0 +1,105 @@
+{
+  "operation": "topicCategories",
+  "kind": "graphql",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "POST",
+  "path": "/gql2",
+  "graphql": {
+    "operationName": "topicCategories",
+    "operationType": "query",
+    "query": "query topicCategories { topicCategories { edges { node { id name urlkey } } } }",
+    "persisted": false
+  },
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "apollographql-client-name": null,
+      "baggage": null,
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "traceparent": null,
+      "user-agent": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {}
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "access-control-allow-credentials": null,
+        "access-control-allow-headers": null,
+        "access-control-allow-methods": null,
+        "access-control-allow-origin": null,
+        "access-control-max-age": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "object",
+              "fields": {
+                "topicCategories": {
+                  "type": "object",
+                  "fields": {
+                    "edges": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "node": {
+                            "type": "object",
+                            "fields": {
+                              "id": {
+                                "type": "string",
+                                "format": "numeric"
+                              },
+                              "name": {
+                                "type": "string"
+                              },
+                              "urlkey": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0
+}

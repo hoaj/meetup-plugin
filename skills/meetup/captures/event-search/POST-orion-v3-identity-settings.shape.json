@@ -1,0 +1,63 @@
+{
+  "operation": "POST /orion/v3/identity/settings",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "POST",
+  "path": "/orion/v3/identity/settings",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "baggage": null,
+      "bsp-id": null,
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "user-agent": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "local_storage_id": {
+            "type": "string"
+          },
+          "browser_id": {
+            "type": "string"
+          },
+          "is_logged_in": {
+            "type": "boolean"
+          },
+          "is_organizer": {
+            "type": "boolean"
+          },
+          "is_pro_group_leader": {
+            "type": "boolean"
+          },
+          "is_pro_group_primary_organizer": {
+            "type": "boolean"
+          },
+          "is_pro_admin": {
+            "type": "boolean"
+          },
+          "is_meetup_plus_subscriber": {
+            "type": "boolean"
+          },
+          "bsp_id": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "responses": [],
+  "seen": 1,
+  "aborted": 1
+}

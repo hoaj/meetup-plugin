@@ -1,0 +1,445 @@
+{
+  "operation": "getPastGroupEvents",
+  "kind": "graphql",
+  "effect": "write",
+  "effectUnknown": true,
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "POST",
+  "path": "/gql2",
+  "graphql": {
+    "operationName": "getPastGroupEvents",
+    "operationType": "query",
+    "query": null,
+    "persisted": true
+  },
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "accept-language": null,
+      "apollographql-client-name": null,
+      "baggage": null,
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "user-agent": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {
+        "urlname": {
+          "type": "string"
+        },
+        "beforeDateTime": {
+          "type": "string",
+          "format": "datetime"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "access-control-allow-credentials": null,
+        "access-control-allow-headers": null,
+        "access-control-allow-methods": null,
+        "access-control-allow-origin": null,
+        "access-control-max-age": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "object",
+              "fields": {
+                "groupByUrlname": {
+                  "type": "object",
+                  "fields": {
+                    "id": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "organizer": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string",
+                          "format": "numeric"
+                        },
+                        "isStarterOrganizer": {
+                          "type": "boolean"
+                        },
+                        "__typename": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "events": {
+                      "type": "object",
+                      "fields": {
+                        "totalCount": {
+                          "type": "number"
+                        },
+                        "pageInfo": {
+                          "type": "object",
+                          "fields": {
+                            "endCursor": {
+                              "type": "string"
+                            },
+                            "hasNextPage": {
+                              "type": "boolean"
+                            },
+                            "__typename": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "edges": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "node": {
+                                "type": "object",
+                                "fields": {
+                                  "id": {
+                                    "type": "string",
+                                    "format": "numeric"
+                                  },
+                                  "title": {
+                                    "type": "string"
+                                  },
+                                  "eventUrl": {
+                                    "type": "string"
+                                  },
+                                  "description": {
+                                    "type": "string"
+                                  },
+                                  "isSaved": {
+                                    "type": "boolean"
+                                  },
+                                  "group": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "string",
+                                        "format": "numeric"
+                                      },
+                                      "name": {
+                                        "type": "string"
+                                      },
+                                      "timezone": {
+                                        "type": "string"
+                                      },
+                                      "keyGroupPhoto": {
+                                        "type": "object",
+                                        "fields": {
+                                          "id": {
+                                            "type": "string",
+                                            "format": "numeric"
+                                          },
+                                          "baseUrl": {
+                                            "type": "string"
+                                          },
+                                          "highResUrl": {
+                                            "type": "string"
+                                          },
+                                          "__typename": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "creatorMember": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "string",
+                                        "format": "numeric"
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "eventHosts": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "object",
+                                      "fields": {
+                                        "memberId": {
+                                          "type": "string",
+                                          "format": "numeric"
+                                        },
+                                        "__typename": {
+                                          "type": "string"
+                                        }
+                                      }
+                                    }
+                                  },
+                                  "feeSettings": {
+                                    "type": "null"
+                                  },
+                                  "venue": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "string",
+                                        "format": "numeric"
+                                      },
+                                      "name": {
+                                        "type": "string"
+                                      },
+                                      "address": {
+                                        "type": "string"
+                                      },
+                                      "city": {
+                                        "type": "string"
+                                      },
+                                      "state": {
+                                        "type": "string"
+                                      },
+                                      "country": {
+                                        "type": "string"
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "dateTime": {
+                                    "type": "string",
+                                    "format": "datetime"
+                                  },
+                                  "createdTime": {
+                                    "type": "string",
+                                    "format": "datetime"
+                                  },
+                                  "endTime": {
+                                    "type": "string",
+                                    "format": "datetime"
+                                  },
+                                  "going": {
+                                    "type": "object",
+                                    "fields": {
+                                      "totalCount": {
+                                        "type": "number"
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "isAttending": {
+                                    "type": "boolean"
+                                  },
+                                  "isOnline": {
+                                    "type": "boolean"
+                                  },
+                                  "eventType": {
+                                    "type": "string"
+                                  },
+                                  "status": {
+                                    "type": "string"
+                                  },
+                                  "series": {
+                                    "type": "null"
+                                  },
+                                  "featuredEventPhoto": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "string",
+                                        "format": "numeric"
+                                      },
+                                      "baseUrl": {
+                                        "type": "string"
+                                      },
+                                      "highResUrl": {
+                                        "type": "string"
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "displayPhoto": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "string",
+                                        "format": "numeric"
+                                      },
+                                      "baseUrl": {
+                                        "type": "string"
+                                      },
+                                      "highResUrl": {
+                                        "type": "string"
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "rsvpState": {
+                                    "type": "string"
+                                  },
+                                  "rsvps": {
+                                    "type": "object",
+                                    "fields": {
+                                      "totalCount": {
+                                        "type": "number"
+                                      },
+                                      "edges": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "object",
+                                          "fields": {
+                                            "node": {
+                                              "type": "object",
+                                              "fields": {
+                                                "id": {
+                                                  "type": "string",
+                                                  "format": "numeric"
+                                                },
+                                                "member": {
+                                                  "type": "object",
+                                                  "fields": {
+                                                    "id": {
+                                                      "type": "string",
+                                                      "format": "numeric"
+                                                    },
+                                                    "name": {
+                                                      "type": "string"
+                                                    },
+                                                    "memberPhoto": {
+                                                      "type": "union",
+                                                      "anyOf": [
+                                                        {
+                                                          "type": "null"
+                                                        },
+                                                        {
+                                                          "type": "object",
+                                                          "fields": {
+                                                            "id": {
+                                                              "type": "string",
+                                                              "format": "numeric"
+                                                            },
+                                                            "source": {
+                                                              "type": "string"
+                                                            },
+                                                            "__typename": {
+                                                              "type": "string"
+                                                            }
+                                                          }
+                                                        }
+                                                      ]
+                                                    },
+                                                    "__typename": {
+                                                      "type": "string"
+                                                    }
+                                                  }
+                                                },
+                                                "__typename": {
+                                                  "type": "string"
+                                                }
+                                              }
+                                            },
+                                            "__typename": {
+                                              "type": "string"
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "maxTickets": {
+                                    "type": "number"
+                                  },
+                                  "actions": {
+                                    "type": "array"
+                                  },
+                                  "rsvpSettings": {
+                                    "type": "object",
+                                    "fields": {
+                                      "rsvpsClosed": {
+                                        "type": "boolean"
+                                      },
+                                      "__typename": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  },
+                                  "isNetworkEvent": {
+                                    "type": "boolean"
+                                  },
+                                  "networkEvent": {
+                                    "type": "null"
+                                  },
+                                  "socialLabels": {
+                                    "type": "array"
+                                  },
+                                  "socialProofInsights": {
+                                    "type": "null"
+                                  },
+                                  "__typename": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "__typename": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "__typename": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0,
+  "allowedRead": true
+}

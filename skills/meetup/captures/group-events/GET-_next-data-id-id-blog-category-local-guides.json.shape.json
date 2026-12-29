@@ -1,0 +1,59 @@
+{
+  "operation": "GET /_next/data/:id/:id/blog/category/local-guides.json",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "GET",
+  "path": "/_next/data/:id/:id/blog/category/local-guides.json",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "baggage": null,
+      "cookie": null,
+      "purpose": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "traceparent": null,
+      "user-agent": null,
+      "x-middleware-prefetch": null,
+      "x-nextjs-data": null
+    }
+  },
+  "responses": [
+    {
+      "status": 404,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "cache-control": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-nextjs-matched-path": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "SIFT_SESSION_ID"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {}
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

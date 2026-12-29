@@ -1,0 +1,167 @@
+{
+  "operation": "GET /_next/data/:id/:id/license-attribution/index.html.json",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "GET",
+  "path": "/_next/data/:id/:id/license-attribution/index.html.json",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "baggage": null,
+      "cookie": null,
+      "purpose": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "traceparent": null,
+      "user-agent": null,
+      "x-middleware-prefetch": null,
+      "x-nextjs-data": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "accept-ranges": null,
+        "cache-control": null,
+        "content-encoding": null,
+        "content-security-policy": null,
+        "content-type": "text/html",
+        "date": null,
+        "last-modified": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "SIFT_SESSION_ID"
+      ],
+      "body": {
+        "kind": "html",
+        "outline": [
+          {
+            "tag": "body",
+            "classes": [
+              "bg-gray-:id",
+              "text-gray-:id"
+            ],
+            "children": [
+              {
+                "tag": "div",
+                "id": "repoList",
+                "classes": [
+                  "active",
+                  "bg-white",
+                  "max-w-2xl",
+                  "mt-:id",
+                  "mx-auto",
+                  "p-4",
+                  "rounded-lg",
+                  "section",
+                  "shadow-md"
+                ],
+                "children": [
+                  {
+                    "tag": "h2",
+                    "classes": [
+                      "font-bold",
+                      "mb-4",
+                      "text-2xl",
+                      "text-gray-:id"
+                    ],
+                    "text": true
+                  },
+                  {
+                    "tag": "ul",
+                    "id": "repoListContent",
+                    "classes": [
+                      "flex",
+                      "flex-col",
+                      "w-full"
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "id": "licenseSection",
+                "classes": [
+                  "bg-white",
+                  "fixed",
+                  "hidden",
+                  "inset-0",
+                  "license-section",
+                  "overflow-y-auto",
+                  "p-6",
+                  "section"
+                ],
+                "children": [
+                  {
+                    "tag": "button",
+                    "classes": [
+                      "back-button"
+                    ],
+                    "attrs": [
+                      "onclick"
+                    ],
+                    "text": true,
+                    "children": [
+                      {
+                        "tag": "svg",
+                        "classes": [
+                          "h-4",
+                          "w-4"
+                        ],
+                        "attrs": [
+                          "fill",
+                          "stroke",
+                          "stroke-width",
+                          "viewbox",
+                          "xmlns"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "a",
+                    "id": "repoLink",
+                    "classes": [
+                      "hidden",
+                      "text-blue-:id"
+                    ],
+                    "attrs": [
+                      "href"
+                    ]
+                  },
+                  {
+                    "tag": "pre",
+                    "id": "licenseText",
+                    "classes": [
+                      "mt-4",
+                      "text-gray-:id",
+                      "text-sm",
+                      "whitespace-pre-wrap"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0,
+  "html": true
+}

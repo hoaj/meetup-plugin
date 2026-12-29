@@ -1,0 +1,60 @@
+{
+  "operation": "GET /_next/data/:id/:id/meetup-pro.json",
+  "kind": "rest",
+  "effect": "read",
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "GET",
+  "path": "/_next/data/:id/:id/meetup-pro.json",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "baggage": null,
+      "cookie": null,
+      "purpose": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "traceparent": null,
+      "user-agent": null,
+      "x-middleware-prefetch": null,
+      "x-nextjs-data": null
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "text/html",
+      "headers": {
+        "accept-ranges": null,
+        "cache-control": null,
+        "content-security-policy": null,
+        "content-type": "text/html",
+        "date": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-matched-path": null,
+        "x-middleware-skip": null,
+        "x-xss-protection": null
+      },
+      "setCookies": [
+        "SIFT_SESSION_ID"
+      ],
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {}
+        }
+      }
+    }
+  ],
+  "seen": 2,
+  "aborted": 0
+}

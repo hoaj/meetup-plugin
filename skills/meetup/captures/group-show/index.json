@@ -1,0 +1,391 @@
+{
+  "task": "group-show",
+  "startPath": "/:id/",
+  "write": false,
+  "operations": [
+    {
+      "operation": "GET /:id/",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "html": true,
+      "method": "GET",
+      "host": "www.meetup.com",
+      "path": "/:id/",
+      "file": "GET-id.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /intl/:id",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.meetup.com",
+      "path": "/intl/:id",
+      "file": "GET-intl-id.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "getSelf",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getSelf.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "getLastSentimentSurveyResponse",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getLastSentimentSurveyResponse.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "unreadMessages",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "unreadMessages.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "getGroupFeedbackInfo",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getGroupFeedbackInfo.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "groupHome",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "allowedRead": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "groupHome.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "getGroupDiscussions",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getGroupDiscussions.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "getOrganizerSubscription",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getOrganizerSubscription.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "getMemberSubscription",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getMemberSubscription.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "GET /_next/data/:id/en-US.json",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.meetup.com",
+      "path": "/_next/data/:id/en-US.json",
+      "file": "GET-_next-data-id-en-US.json.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /_next/data/:id/:id/:id.json",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.meetup.com",
+      "path": "/_next/data/:id/:id/:id.json",
+      "file": "GET-_next-data-id-id-id.json.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /_next/data/:id/:id/:id/members.json",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.meetup.com",
+      "path": "/_next/data/:id/:id/:id/members.json",
+      "file": "GET-_next-data-id-id-id-members.json.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /_next/data/:id/:id/:id/:id.json",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.meetup.com",
+      "path": "/_next/data/:id/:id/:id/:id.json",
+      "file": "GET-_next-data-id-id-id-id.json.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 2,
+      "aborted": 0
+    },
+    {
+      "operation": "getIsInCumulativeImpactTreatmentSegment",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getIsInCumulativeImpactTreatmentSegment.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "groupSimilarEventsByEvent",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "groupSimilarEventsByEvent.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "groupSimilarEvents",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "groupSimilarEvents.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "POST /:id",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/:id",
+      "file": "POST-id.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 10,
+      "aborted": 10
+    },
+    {
+      "operation": "GET /_next/static/css/:id",
+      "kind": "rest",
+      "effect": "read",
+      "method": "GET",
+      "host": "www.meetup.com",
+      "path": "/_next/static/css/:id",
+      "file": "GET-_next-static-css-id.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 3,
+      "aborted": 0
+    },
+    {
+      "operation": "getLocationSearch",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getLocationSearch.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "groupAdDisplayStatus",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "groupAdDisplayStatus.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "GET /wsdk/controller/:id",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "rkt.meetup.com",
+      "path": "/wsdk/controller/:id",
+      "file": "rkt.meetup.com-GET-wsdk-controller-id.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "GET /wsdk/plugins/dcui/index.html",
+      "kind": "rest",
+      "effect": "read",
+      "navigation": true,
+      "method": "GET",
+      "host": "rkt.meetup.com",
+      "path": "/wsdk/plugins/dcui/index.html",
+      "file": "rkt.meetup.com-GET-wsdk-plugins-dcui-index.html.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 1,
+      "aborted": 0
+    },
+    {
+      "operation": "POST /orion/v3/identity/settings",
+      "kind": "rest",
+      "effect": "write",
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/orion/v3/identity/settings",
+      "file": "POST-orion-v3-identity-settings.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 1,
+      "aborted": 1
+    },
+    {
+      "operation": "getMemberSubscriptionProfile",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getMemberSubscriptionProfile.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    },
+    {
+      "operation": "getSelfSubscriptionProfile",
+      "kind": "graphql",
+      "effect": "write",
+      "effectUnknown": true,
+      "method": "POST",
+      "host": "www.meetup.com",
+      "path": "/gql2",
+      "file": "getSelfSubscriptionProfile.shape.json",
+      "pages": [
+        "/:id/"
+      ],
+      "seen": 6,
+      "aborted": 6
+    }
+  ]
+}

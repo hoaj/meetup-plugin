@@ -1,0 +1,335 @@
+{
+  "operation": "getEventHomeClientOnly",
+  "kind": "graphql",
+  "effect": "write",
+  "effectUnknown": true,
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "POST",
+  "path": "/gql2",
+  "graphql": {
+    "operationName": "getEventHomeClientOnly",
+    "operationType": "query",
+    "query": null,
+    "persisted": true
+  },
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "accept-language": null,
+      "apollographql-client-name": null,
+      "baggage": null,
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "user-agent": null
+    },
+    "variables": {
+      "type": "object",
+      "fields": {
+        "eventId": {
+          "type": "string",
+          "format": "numeric"
+        }
+      }
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "contentType": "application/json",
+      "headers": {
+        "accept-ranges": null,
+        "access-control-allow-credentials": null,
+        "access-control-allow-headers": null,
+        "access-control-allow-methods": null,
+        "access-control-allow-origin": null,
+        "access-control-max-age": null,
+        "cache-control": null,
+        "content-length": null,
+        "content-security-policy": null,
+        "content-type": "application/json",
+        "date": null,
+        "strict-transport-security": null,
+        "vary": null,
+        "x-cache": null,
+        "x-cache-hits": null,
+        "x-content-type-options": null,
+        "x-frame-options": null,
+        "x-xss-protection": null
+      },
+      "body": {
+        "kind": "json",
+        "shape": {
+          "type": "object",
+          "fields": {
+            "data": {
+              "type": "object",
+              "fields": {
+                "event": {
+                  "type": "object",
+                  "fields": {
+                    "id": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "attendanceForecast": {
+                      "type": "null"
+                    },
+                    "isSaved": {
+                      "type": "boolean"
+                    },
+                    "isAttending": {
+                      "type": "boolean"
+                    },
+                    "going": {
+                      "type": "object",
+                      "fields": {
+                        "totalCount": {
+                          "type": "number"
+                        },
+                        "__typename": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "token": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "venues": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "id": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "eventVenueOptions": {
+                            "type": "object",
+                            "fields": {
+                              "rsvpLimit": {
+                                "type": "number"
+                              },
+                              "guestLimit": {
+                                "type": "number"
+                              },
+                              "goingCount": {
+                                "type": "number"
+                              },
+                              "howToFindUs": {
+                                "type": "string"
+                              },
+                              "feeSettings": {
+                                "type": "null"
+                              },
+                              "__typename": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "earlyBirdDiscount": {
+                            "type": "null"
+                          },
+                          "__typename": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "feeSettings": {
+                      "type": "null"
+                    },
+                    "rsvpSurveySettings": {
+                      "type": "null"
+                    },
+                    "newRsvpSurveySettings": {
+                      "type": "null"
+                    },
+                    "rsvpQuestions": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "fields": {
+                          "questionId": {
+                            "type": "string",
+                            "format": "numeric"
+                          },
+                          "text": {
+                            "type": "string"
+                          },
+                          "__typename": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "rsvp": {
+                      "type": "null"
+                    },
+                    "howToFindUs": {
+                      "type": "string"
+                    },
+                    "actions": {
+                      "type": "array"
+                    },
+                    "isEventCommentsEnabled": {
+                      "type": "boolean"
+                    },
+                    "isCheckInEnabled": {
+                      "type": "boolean"
+                    },
+                    "eventChat": {
+                      "type": "null"
+                    },
+                    "eventChatWelcomeMessage": {
+                      "type": "null"
+                    },
+                    "rsvpState": {
+                      "type": "string"
+                    },
+                    "fundraising": {
+                      "type": "object",
+                      "fields": {
+                        "enabled": {
+                          "type": "boolean"
+                        },
+                        "__typename": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "networkEvent": {
+                      "type": "null"
+                    },
+                    "creatorMember": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string",
+                          "format": "numeric"
+                        },
+                        "memberPhoto": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "baseUrl": {
+                              "type": "string"
+                            },
+                            "__typename": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "__typename": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "group": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string",
+                          "format": "numeric"
+                        },
+                        "isPrimaryOrganizer": {
+                          "type": "boolean"
+                        },
+                        "isMember": {
+                          "type": "boolean"
+                        },
+                        "lat": {
+                          "type": "number"
+                        },
+                        "lon": {
+                          "type": "number"
+                        },
+                        "membershipMetadata": {
+                          "type": "null"
+                        },
+                        "memberPhoto": {
+                          "type": "null"
+                        },
+                        "fundraising": {
+                          "type": "null"
+                        },
+                        "stats": {
+                          "type": "object",
+                          "fields": {
+                            "eventRatings": {
+                              "type": "object",
+                              "fields": {
+                                "total": {
+                                  "type": "number"
+                                },
+                                "average": {
+                                  "type": "number"
+                                },
+                                "__typename": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "__typename": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "organizer": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "paypalSettings": {
+                              "type": "null"
+                            },
+                            "isStarterOrganizer": {
+                              "type": "boolean"
+                            },
+                            "__typename": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "proNetwork": {
+                          "type": "null"
+                        },
+                        "__typename": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "socialLabels": {
+                      "type": "array"
+                    },
+                    "__typename": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "seen": 1,
+  "aborted": 0,
+  "allowedRead": true
+}

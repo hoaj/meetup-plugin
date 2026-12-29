@@ -1,0 +1,768 @@
+{
+  "operation": "POST /:id",
+  "kind": "rest",
+  "effect": "write",
+  "resourceType": "fetch",
+  "host": "www.meetup.com",
+  "method": "POST",
+  "path": "/:id",
+  "request": {
+    "headers": {
+      "accept": "*/*",
+      "baggage": null,
+      "bsp-id": null,
+      "content-type": "application/json",
+      "cookie": null,
+      "origin": null,
+      "pico-client-id": null,
+      "pico-version": null,
+      "referer": null,
+      "sec-ch-ua": null,
+      "sec-ch-ua-mobile": null,
+      "sec-ch-ua-platform": null,
+      "sentry-trace": null,
+      "traceparent": null,
+      "user-agent": null,
+      "x-pico-auth": null,
+      "x-pico-is-development": null
+    },
+    "body": {
+      "kind": "json",
+      "shape": {
+        "type": "object",
+        "fields": {
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "fields": {
+                "id": {
+                  "type": "string"
+                },
+                "timestamp": {
+                  "type": "number"
+                },
+                "type": {
+                  "type": "string"
+                },
+                "request_timestamp": {
+                  "type": "number"
+                },
+                "app": {
+                  "type": "string"
+                },
+                "user": {
+                  "type": "object",
+                  "fields": {
+                    "ids": {
+                      "type": "object",
+                      "fields": {
+                        "local_storage_id": {
+                          "type": "string"
+                        },
+                        "orion_lsid": {
+                          "type": "string"
+                        },
+                        "session_id": {
+                          "type": "string"
+                        },
+                        "browser_id": {
+                          "type": "string"
+                        },
+                        "indexed_db_id": {
+                          "type": "string"
+                        },
+                        "meetup_local_storage_id": {
+                          "type": "string",
+                          "format": "numeric"
+                        }
+                      }
+                    },
+                    "info": {
+                      "type": "object",
+                      "fields": {
+                        "user_agent": {
+                          "type": "string"
+                        },
+                        "is_app_native_webview": {
+                          "type": "boolean"
+                        },
+                        "active_screen_size_breakpoint": {
+                          "type": "string"
+                        },
+                        "landing_url": {
+                          "type": "string"
+                        },
+                        "landing_page_info": {
+                          "type": "object",
+                          "fields": {}
+                        },
+                        "landing_page_info_json": {
+                          "type": "string"
+                        },
+                        "persistent": {
+                          "type": "object",
+                          "fields": {}
+                        },
+                        "client_side_experiments": {
+                          "type": "string"
+                        }
+                      },
+                      "optional": [
+                        "active_screen_size_breakpoint",
+                        "client_side_experiments",
+                        "is_app_native_webview",
+                        "landing_page_info",
+                        "landing_page_info_json",
+                        "landing_url",
+                        "persistent",
+                        "user_agent"
+                      ]
+                    }
+                  }
+                },
+                "data": {
+                  "type": "object",
+                  "fields": {
+                    "subtype": {
+                      "type": "string"
+                    },
+                    "session_start_id": {
+                      "type": "string"
+                    },
+                    "session_id": {
+                      "type": "string"
+                    },
+                    "seconds_from_session_start": {
+                      "type": "number"
+                    },
+                    "action_kind": {
+                      "type": "string"
+                    },
+                    "action_info": {
+                      "type": "object",
+                      "fields": {
+                        "source": {
+                          "type": "string"
+                        },
+                        "method": {
+                          "type": "string"
+                        },
+                        "city": {
+                          "type": "string"
+                        },
+                        "state": {
+                          "type": "string"
+                        },
+                        "country": {
+                          "type": "string"
+                        },
+                        "type_filter": {
+                          "type": "string"
+                        },
+                        "is_revamped_find_enabled": {
+                          "type": "boolean"
+                        },
+                        "page": {
+                          "type": "string"
+                        },
+                        "page_tracking_id": {
+                          "type": "string"
+                        },
+                        "path": {
+                          "type": "string"
+                        },
+                        "path_snapshot": {
+                          "type": "string"
+                        },
+                        "referrer": {
+                          "type": "string"
+                        },
+                        "has_text_fragment": {
+                          "type": "boolean"
+                        },
+                        "recommendation": {
+                          "type": "object",
+                          "fields": {
+                            "origin": {
+                              "type": "object",
+                              "fields": {
+                                "page": {
+                                  "type": "string"
+                                },
+                                "url": {
+                                  "type": "string"
+                                },
+                                "has_ads": {
+                                  "type": "boolean"
+                                }
+                              },
+                              "optional": [
+                                "has_ads"
+                              ]
+                            },
+                            "is_keyword_search": {
+                              "type": "boolean"
+                            },
+                            "non_keyword_search_filters": {
+                              "type": "object",
+                              "fields": {
+                                "first": {
+                                  "type": "number"
+                                },
+                                "lat": {
+                                  "type": "string",
+                                  "format": "numeric"
+                                },
+                                "lon": {
+                                  "type": "string",
+                                  "format": "numeric"
+                                },
+                                "start_date_range": {
+                                  "type": "string",
+                                  "format": "datetime"
+                                },
+                                "number_of_events_for_series": {
+                                  "type": "number"
+                                },
+                                "series_start_date": {
+                                  "type": "string",
+                                  "format": "datetime"
+                                },
+                                "sort_field": {
+                                  "type": "string"
+                                },
+                                "do_consolidate_events": {
+                                  "type": "boolean"
+                                },
+                                "do_promote_paypal_events": {
+                                  "type": "boolean"
+                                },
+                                "index_alias": {
+                                  "type": "string"
+                                },
+                                "data_configuration": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "returned_events": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "fields": {
+                                  "event_id": {
+                                    "type": "string",
+                                    "format": "numeric"
+                                  },
+                                  "rank": {
+                                    "type": "number"
+                                  },
+                                  "recommendation": {
+                                    "type": "object",
+                                    "fields": {
+                                      "id": {
+                                        "type": "string"
+                                      },
+                                      "source": {
+                                        "type": "string"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "id": {
+                              "type": "string"
+                            },
+                            "source": {
+                              "type": "string"
+                            }
+                          },
+                          "optional": [
+                            "id",
+                            "returned_events",
+                            "source"
+                          ]
+                        },
+                        "search_id": {
+                          "type": "string"
+                        },
+                        "ad_type": {
+                          "type": "string"
+                        },
+                        "ad_unit_id": {
+                          "type": "string"
+                        },
+                        "ad_mediator": {
+                          "type": "string"
+                        },
+                        "ad_location": {
+                          "type": "string"
+                        },
+                        "event": {
+                          "type": "object",
+                          "fields": {
+                            "id": {
+                              "type": "string",
+                              "format": "numeric"
+                            },
+                            "rank": {
+                              "type": "number"
+                            },
+                            "seen_action_subtype": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "event_origin": {
+                          "type": "string"
+                        },
+                        "event_type": {
+                          "type": "string"
+                        }
+                      },
+                      "optional": [
+                        "ad_location",
+                        "ad_mediator",
+                        "ad_type",
+                        "ad_unit_id",
+                        "city",
+                        "country",
+                        "event",
+                        "event_origin",
+                        "event_type",
+                        "has_text_fragment",
+                        "is_revamped_find_enabled",
+                        "method",
+                        "page",
+                        "page_tracking_id",
+                        "path",
+                        "path_snapshot",
+                        "recommendation",
+                        "referrer",
+                        "search_id",
+                        "source",
+                        "state",
+                        "type_filter"
+                      ]
+                    }
+                  },
+                  "optional": [
+                    "action_info",
+                    "action_kind",
+                    "subtype"
+                  ]
+                },
+                "event_id": {
+                  "type": "string"
+                },
+                "event_name": {
+                  "type": "string"
+                },
+                "payload": {
+                  "type": "object",
+                  "fields": {
+                    "ping_type": {
+                      "type": "string"
+                    },
+                    "recommendation": {
+                      "type": "object",
+                      "fields": {
+                        "origin": {
+                          "type": "object",
+                          "fields": {
+                            "page": {
+                              "type": "string"
+                            },
+                            "url": {
+                              "type": "string"
+                            },
+                            "has_ads": {
+                              "type": "boolean"
+                            }
+                          },
+                          "optional": [
+                            "has_ads"
+                          ]
+                        },
+                        "is_keyword_search": {
+                          "type": "boolean"
+                        },
+                        "non_keyword_search_filters": {
+                          "type": "object",
+                          "fields": {
+                            "first": {
+                              "type": "number"
+                            },
+                            "lat": {
+                              "type": "number"
+                            },
+                            "lon": {
+                              "type": "number"
+                            },
+                            "start_date_range": {
+                              "type": "string",
+                              "format": "datetime"
+                            },
+                            "number_of_events_for_series": {
+                              "type": "number"
+                            },
+                            "series_start_date": {
+                              "type": "string",
+                              "format": "date"
+                            },
+                            "sort_field": {
+                              "type": "string"
+                            },
+                            "do_consolidate_events": {
+                              "type": "boolean"
+                            },
+                            "do_promote_paypal_events": {
+                              "type": "boolean"
+                            },
+                            "index_alias": {
+                              "type": "string"
+                            },
+                            "data_configuration": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "returned_events": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "fields": {
+                              "event_id": {
+                                "type": "string",
+                                "format": "numeric"
+                              },
+                              "rank": {
+                                "type": "number"
+                              },
+                              "recommendation": {
+                                "type": "object",
+                                "fields": {
+                                  "id": {
+                                    "type": "string"
+                                  },
+                                  "source": {
+                                    "type": "string"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "id": {
+                          "type": "string"
+                        },
+                        "source": {
+                          "type": "string"
+                        }
+                      },
+                      "optional": [
+                        "id",
+                        "returned_events",
+                        "source"
+                      ]
+                    },
+                    "search_id": {
+                      "type": "string"
+                    },
+                    "ad_type": {
+                      "type": "string"
+                    },
+                    "ad_unit_id": {
+                      "type": "string"
+                    },
+                    "ad_mediator": {
+                      "type": "string"
+                    },
+                    "ad_location": {
+                      "type": "string"
+                    },
+                    "type_filter": {
+                      "type": "string"
+                    },
+                    "is_revamped_find_enabled": {
+                      "type": "boolean"
+                    },
+                    "page": {
+                      "type": "string"
+                    },
+                    "page_tracking_id": {
+                      "type": "string"
+                    },
+                    "path": {
+                      "type": "string"
+                    },
+                    "path_snapshot": {
+                      "type": "string"
+                    },
+                    "referrer": {
+                      "type": "string"
+                    },
+                    "has_text_fragment": {
+                      "type": "boolean"
+                    },
+                    "source": {
+                      "type": "string"
+                    },
+                    "method": {
+                      "type": "string"
+                    },
+                    "city": {
+                      "type": "string"
+                    },
+                    "state": {
+                      "type": "string"
+                    },
+                    "country": {
+                      "type": "string"
+                    },
+                    "event": {
+                      "type": "object",
+                      "fields": {
+                        "id": {
+                          "type": "string",
+                          "format": "numeric"
+                        },
+                        "rank": {
+                          "type": "number"
+                        },
+                        "seen_action_subtype": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "event_origin": {
+                      "type": "string"
+                    },
+                    "event_type": {
+                      "type": "string"
+                    },
+                    "trigger": {
+                      "type": "string"
+                    },
+                    "consent_groups": {
+                      "type": "object",
+                      "fields": {
+                        "strictly_necessary": {
+                          "type": "boolean"
+                        },
+                        "performance": {
+                          "type": "boolean"
+                        },
+                        "functional": {
+                          "type": "boolean"
+                        },
+                        "targeting": {
+                          "type": "boolean"
+                        },
+                        "social_media": {
+                          "type": "boolean"
+                        },
+                        "us_sale_or_share": {
+                          "type": "boolean"
+                        }
+                      }
+                    },
+                    "active_groups_string": {
+                      "type": "string"
+                    },
+                    "gpp": {
+                      "type": "string"
+                    },
+                    "gpp_sid": {
+                      "type": "string"
+                    },
+                    "tcf_string": {
+                      "type": "string"
+                    },
+                    "us_privacy": {
+                      "type": "string"
+                    },
+                    "gpc_signaled": {
+                      "type": "boolean"
+                    },
+                    "current_path": {
+                      "type": "string"
+                    }
+                  },
+                  "optional": [
+                    "active_groups_string",
+                    "ad_location",
+                    "ad_mediator",
+                    "ad_type",
+                    "ad_unit_id",
+                    "city",
+                    "consent_groups",
+                    "country",
+                    "current_path",
+                    "event",
+                    "event_origin",
+                    "event_type",
+                    "gpc_signaled",
+                    "gpp",
+                    "gpp_sid",
+                    "has_text_fragment",
+                    "is_revamped_find_enabled",
+                    "method",
+                    "page",
+                    "page_tracking_id",
+                    "path",
+                    "path_snapshot",
+                    "ping_type",
+                    "recommendation",
+                    "referrer",
+                    "search_id",
+                    "source",
+                    "state",
+                    "tcf_string",
+                    "trigger",
+                    "type_filter",
+                    "us_privacy"
+                  ]
+                },
+                "identifiers": {
+                  "type": "object",
+                  "fields": {
+                    "local_storage_id": {
+                      "type": "string"
+                    },
+                    "session_storage_id": {
+                      "type": "string"
+                    },
+                    "cookie_storage_id": {
+                      "type": "string"
+                    },
+                    "browser_id": {
+                      "type": "string"
+                    },
+                    "orion_lsid": {
+                      "type": "string"
+                    },
+                    "meetup_local_storage_id": {
+                      "type": "string",
+                      "format": "numeric"
+                    },
+                    "legacy_local_storage_id": {
+                      "type": "string"
+                    }
+                  },
+                  "optional": [
+                    "legacy_local_storage_id"
+                  ]
+                },
+                "context": {
+                  "type": "object",
+                  "fields": {
+                    "device_browser": {
+                      "type": "string"
+                    },
+                    "device_os": {
+                      "type": "string"
+                    },
+                    "device_os_version": {
+                      "type": "string"
+                    },
+                    "device_type": {
+                      "type": "string"
+                    },
+                    "language": {
+                      "type": "string"
+                    },
+                    "locale": {
+                      "type": "string"
+                    },
+                    "session_id": {
+                      "type": "string"
+                    },
+                    "sdk_version": {
+                      "type": "string"
+                    },
+                    "timezone_daylight_saving": {
+                      "type": "boolean"
+                    },
+                    "timezone_name": {
+                      "type": "string"
+                    },
+                    "timezone_seconds": {
+                      "type": "number"
+                    },
+                    "user_agent": {
+                      "type": "string"
+                    },
+                    "is_app_native_webview": {
+                      "type": "boolean"
+                    },
+                    "active_screen_size_breakpoint": {
+                      "type": "string"
+                    },
+                    "redesign_segment": {
+                      "type": "string"
+                    },
+                    "landing_url": {
+                      "type": "string"
+                    },
+                    "landing_page_info": {
+                      "type": "object",
+                      "fields": {}
+                    },
+                    "landing_page_info_json": {
+                      "type": "string"
+                    }
+                  },
+                  "optional": [
+                    "landing_page_info",
+                    "landing_page_info_json",
+                    "landing_url"
+                  ]
+                },
+                "event_timestamp": {
+                  "type": "string",
+                  "format": "datetime"
+                }
+              },
+              "optional": [
+                "app",
+                "context",
+                "data",
+                "event_id",
+                "event_name",
+                "event_timestamp",
+                "id",
+                "identifiers",
+                "payload",
+                "request_timestamp",
+                "timestamp",
+                "type",
+                "user"
+              ]
+            }
+          },
+          "delta": {
+            "type": "number"
+          },
+          "last_event_timestamp": {
+            "type": "null"
+          },
+          "request_timestamp": {
+            "type": "string",
+            "format": "datetime"
+          }
+        },
+        "optional": [
+          "delta",
+          "last_event_timestamp",
+          "request_timestamp"
+        ]
+      }
+    }
+  },
+  "responses": [],
+  "seen": 10,
+  "aborted": 10
+}

@@ -1,0 +1,20 @@
+{
+  "name": "meetup",
+  "interface": {
+    "displayName": "meetup"
+  },
+  "plugins": [
+    {
+      "name": "meetup",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

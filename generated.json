@@ -1,0 +1,9 @@
+{
+  "generatedWith": "0.36.0",
+  "maintainer": "hoaj",
+  "pluginDir": ".",
+  "tagPrefix": "v",
+  "skills": {
+    "meetup": "0.36.0"
+  }
+}
