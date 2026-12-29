@@ -177,6 +177,15 @@ describe("event search", () => {
     ]);
     expect(sent[0]!.vars).toMatchObject({ startDateRange: "2027-01-10T00:00:00Z[UTC]", endDateRange: "2027-01-10T23:59:59Z[UTC]" });
   });
+  test("a long run of empty days ends the call with no events and a cursor to the next day", async () => {
+    const sent: Sent[] = [];
+    const c = ctx({ recommendedEventsWithSeries: { data: { result: page([]) } } }, sent);
+    const out = (await eventSearch.run({ near: "55.6,12.5", from: "2027-01-01", to: "2027-12-31" } as never, c)) as Out;
+    expect([sent.length, out.events.length]).toEqual([31, 0]);
+    const next = (await eventSearch.run({ near: "55.6,12.5", from: "2027-01-01", to: "2027-12-31", cursor: out.nextCursor } as never, c)) as Out;
+    expect(String(sent[31]!.vars.startDateRange).slice(0, 10)).toBe("2027-02-01");
+    expect(next.nextCursor).not.toBeNull();
+  });
   test("a cursor this search did not give is an input failure", async () => {
     await failsAsInput(eventSearch.run({ near: "55.6,12.5", from: "2027-01-10", to: "2027-01-12", cursor: "Mg==" } as never, ctx({})));
   });

@@ -11,6 +11,8 @@ const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "a date as YYYY-MM-DD");
 
 /** Between two days' searches in one call, to be gentle with Meetup. */
 export const PAUSE = { ms: 300 };
+/** Empty days one call skips at most, so a call ends within half a minute; then it answers no events and a cursor. */
+export const DAYS_PER_CALL = 31;
 
 /**
  * With --to, the cursor is the day being read and Meetup's own cursor in it. Meetup's search over a longer period leaves out
@@ -87,6 +89,7 @@ export default defineCommand({
     const first = from ?? todayIn(place.timezone);
     let { day, after } = cursor ? dayCursor.read(cursor) : { day: first, after: undefined as string | undefined };
     for (let asked = 0; day <= to; asked++) {
+      if (asked === DAYS_PER_CALL) return out([], dayCursor.write(day));
       if (asked) await Bun.sleep(PAUSE.ms);
       // today without --from starts now, as Meetup's search does
       const start = day === first && !from ? undefined : dayBound(day, place.timezone);
