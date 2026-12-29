@@ -5,7 +5,9 @@ import { Failure } from "../src/runtime/envelope";
 import { dayBound, eventIdOf, eventOf, groupOf, localTime, urlnameOf, type Event, type MeetupEvent, type MeetupGroup } from "../src/lib/meetup";
 
 type Out = { events: Event[]; nextCursor: string | null };
-import eventSearch from "../src/commands/event-search";
+import eventSearch, { PAUSE } from "../src/commands/event-search";
+
+PAUSE.ms = 0;
 import groupEvents from "../src/commands/group-events";
 
 const ev = (over: Partial<MeetupEvent> = {}): MeetupEvent => ({
@@ -136,10 +138,47 @@ describe("event search", () => {
   test("a city is looked up; dates become zoned bounds; search words switch to keyword search", async () => {
     const sent: Sent[] = [];
     const c = ctx({ getLocationSearch: place, eventSearchWithSeries: { data: { results: page([ev()], "Mg==") } } }, sent);
-    const out = (await eventSearch.run({ city: "Copenhagen", query: "running", from: "2027-01-10", to: "2027-01-11", sort: "date" } as never, c)) as Out;
+    const out = (await eventSearch.run({ city: "Copenhagen", query: "running", from: "2027-01-10", sort: "date" } as never, c)) as Out;
     expect(sent.map((s) => s.op)).toEqual(["getLocationSearch", "eventSearchWithSeries"]);
-    expect(sent[1]!.vars).toMatchObject({ query: "running", lat: 55.68, startDateRange: "2027-01-10T00:00:00+01:00", endDateRange: "2027-01-11T23:59:59+01:00", sortField: "DATETIME" });
+    expect(sent[1]!.vars).toMatchObject({ query: "running", lat: 55.68, startDateRange: "2027-01-10T00:00:00+01:00", sortField: "DATETIME" });
     expect(out.nextCursor).toBe("Mg==");
+  });
+  test("with --to it searches a day at a time: Meetup's cursor within a day, empty days skipped, null after the last", async () => {
+    const sent: Sent[] = [];
+    // day 10: two pages; day 11: none; day 12: one event
+    const byDay: Record<string, unknown> = {
+      "2027-01-10:": page([ev({ id: "a" })], "Mg=="),
+      "2027-01-10:Mg==": page([ev({ id: "b" })]),
+      "2027-01-11:": page([]),
+      "2027-01-12:": page([ev({ id: "c" })]),
+    };
+    const c: CommandCtx = {
+      ...ctx({}),
+      call: (async (op: { name: string }, vars: Record<string, unknown>) => {
+        sent.push({ op: op.name, vars });
+        return { data: { result: byDay[`${String(vars.startDateRange).slice(0, 10)}:${vars.after ?? ""}`] } };
+      }) as CommandCtx["call"],
+    };
+    const args = { near: "55.6,12.5", from: "2027-01-10", to: "2027-01-12" };
+    const seen: string[] = [];
+    let cursor: string | undefined;
+    for (let i = 0; i < 5; i++) {
+      const out = (await eventSearch.run({ ...args, ...(cursor && { cursor }) } as never, c)) as Out;
+      seen.push(...out.events.map((e) => e.id));
+      if (!out.nextCursor) break;
+      cursor = out.nextCursor;
+    }
+    expect(seen).toEqual(["a", "b", "c"]);
+    expect(sent.map((s) => [String(s.vars.startDateRange).slice(0, 10), String(s.vars.endDateRange).slice(0, 10), s.vars.after ?? null])).toEqual([
+      ["2027-01-10", "2027-01-10", null],
+      ["2027-01-10", "2027-01-10", "Mg=="],
+      ["2027-01-11", "2027-01-11", null],
+      ["2027-01-12", "2027-01-12", null],
+    ]);
+    expect(sent[0]!.vars).toMatchObject({ startDateRange: "2027-01-10T00:00:00Z[UTC]", endDateRange: "2027-01-10T23:59:59Z[UTC]" });
+  });
+  test("a cursor this search did not give is an input failure", async () => {
+    await failsAsInput(eventSearch.run({ near: "55.6,12.5", from: "2027-01-10", to: "2027-01-12", cursor: "Mg==" } as never, ctx({})));
   });
   test("without search words it asks for events near the place, with zone-named bounds", async () => {
     const sent: Sent[] = [];
