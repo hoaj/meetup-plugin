@@ -6,6 +6,13 @@ A plugin for coding agents (Claude Code, Cursor, Codex, GitHub Copilot CLI). Eac
 
 **Maintainer:** [@hoaj](https://github.com/hoaj). Generated with [site-cli-creator](https://github.com/hoaj/site-cli-creator).
 
+## No agent? Run it on Apify
+
+The same CLI runs as an Apify actor: [Meetup Scraper](https://apify.com/hoaj.io/meetup-events-scraper).
+Give it cities or any place, keywords, categories, dates, event, group or search links and download every event or
+group as JSON, CSV or Excel, on a schedule or through Apify's API, with no install. $1.00 per 1,000 items, group
+profiles included.
+
 ## Requirements
 
 - `curl`, which macOS, Linux and Git Bash on Windows already have. The CLI binaries download over HTTPS from this repo's public releases, with no GitHub account.
